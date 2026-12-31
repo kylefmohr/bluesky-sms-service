@@ -1,3 +1,5 @@
+# DON'T USE - No longer maintained. Twilio screwed me over and took my phone number. Leaving up for reference only. 
+
 # bluesky-sms-service
 This program utilizes [Bluesky's atproto API](https://atproto.com/docs) to host a simple Python application in Google Cloud, utilizing a number of Google Cloud services.
 
